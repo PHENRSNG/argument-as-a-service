@@ -6,7 +6,7 @@ authors:
     given-names: Michael Oscar
     affiliation: PHEN
 version: "1.0"
-date-released: 2026-12-23
+date-released: "2026-12-23"
 doi: 10.5281/zenodo.25583517
 url: https://doi.org/10.5281/zenodo.25583517
 repository-code: https://github.com/PHENRSNG/argument-as-a-service
