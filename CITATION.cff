@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use or adapt this founding framework documentation, please cite the Zenodo publication."
+title: "Argument-as-a-Service (AaaS): An Open Framework for Argument Intelligence, Structured Disagreement and Digital Conflict Resolution"
+authors:
+  - family-names: Eneji
+    given-names: Michael Oscar
+    affiliation: PHEN
+version: "1.0"
+date-released: 2026-12-23
+doi: 10.5281/zenodo.25583517
+url: https://doi.org/10.5281/zenodo.25583517
+repository-code: https://github.com/PHENRSNG/argument-as-a-service
+license: CC-BY-4.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25583517
+    description: Founding Zenodo publication
+preferred-citation:
+  type: article
+  title: "Argument-as-a-Service (AaaS): An Open Framework for Argument Intelligence, Structured Disagreement and Digital Conflict Resolution"
+  authors:
+    - family-names: Eneji
+      given-names: Michael Oscar
+      affiliation: PHEN
+  year: 2026
+  doi: 10.5281/zenodo.25583517
+  url: https://doi.org/10.5281/zenodo.25583517
