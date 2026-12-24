@@ -20,6 +20,7 @@ The authoritative original is the founding PDF published on Zenodo:
 - **Zenodo publication record:** https://zenodo.org/records/25583517
 - **Publication date:** 23 December 2026
 - **Accessible Markdown transcription:** [`WHITEPAPER.md`](WHITEPAPER.md)
+- **Founding manifesto:** [`MANIFESTO.md`](MANIFESTO.md)
 - **Machine-readable citation:** [`CITATION.cff`](CITATION.cff)
 
 The published Zenodo PDF is the canonical original. `WHITEPAPER.md` is an accessible transcription of the supplied complete founding text. If a duplicate PDF is present in this repository, it is preserved unchanged.

@@ -2,6 +2,10 @@
 
 This changelog records repository documentation releases. The framework version is 1.0; GitHub release tags use the repository release convention.
 
+## 24 December 2026 — Founding manifesto added
+
+Added the approved standalone AaaS Founding Manifesto v1.0 as `MANIFESTO.md`, authored by Michael Oscar Eneji under PHEN and licensed under CC BY 4.0. Linked it from `README.md`. This is a post-release documentation addition on `main`; the published `v1.0.0` release and its original commit remain unchanged.
+
 ## [1.0.0] — Founding release
 
 **Release title:** Argument-as-a-Service (AaaS) — Founding Framework v1.0  
