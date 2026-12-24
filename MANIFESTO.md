@@ -44,4 +44,4 @@ I, Michael Oscar Eneji, propose Argument-as-a-Service as an open framework for m
 
 **Suggested attribution:** Michael Oscar Eneji (PHEN), *Argument-as-a-Service (AaaS): The Founding Manifesto*, version 1.0 (2026), referencing the founding white paper DOI above.
 
-**Status:** standalone companion to the published white paper; prepared Michael Oscar Eneji. Author authorization to proceed recorded on 24 December 2026. Public GitHub publication pending.
+**Status:** standalone companion to the published white paper; prepared by Michael Oscar Eneji. Author authorization to proceed was recorded on 24 December 2026. Public GitHub publication completed on 24 December 2026.
